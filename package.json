@@ -1,0 +1,20 @@
+{
+  "name": "qualidade-software-exercicio",
+  "version": "1.0.0",
+  "description": "Solucoes em JavaScript para exercicios de qualidade de software.",
+  "main": "src/mdc.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "desafio1": "node src/mdc.js",
+    "desafio2": "node src/indices.js",
+    "desafio3": "node src/soma.js",
+    "desafios": "npm run desafio1 && npm run desafio2 && npm run desafio3"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
